@@ -74,4 +74,8 @@ In order to implement this solution, there are many things you are going to need
 
     ![image](https://github.com/user-attachments/assets/e759d54c-9154-44a2-9b8e-aec7ba6755a2)
 
-    It is worth noting here that the specific "Streaming Endpoint"/"Encoder URL" can be quite finicky. The version shown in these screenshots with the port included seems to work best (i.e., `http://[IP ADDRESS OF DEVICE]:8090/[LINK PI HDMI PORT NAME]`.
+    It is worth noting here that the specific "Streaming Endpoint"/"Encoder URL" can be quite finicky. The version shown in these screenshots with the port included seems to work best, i.e.:
+
+    ```
+    http://[IP ADDRESS OF DEVICE]:8090/[LINK PI HDMI PORT NAME]
+    ```
