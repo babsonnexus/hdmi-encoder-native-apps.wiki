@@ -16,7 +16,7 @@ In the case of PBS, all we need for a new station is the same configuration, but
 
 Thus, for another subnet, the value would be `2` and the same configuration would be selected. This is also true among many other cases where the existing configurations can be used, even if they have extra steps. For instance, **AMC** uses the same configuration and settings as **A&E** even though technically the first step of pressing `Up` is unnecessary. More aptly, a different app from the same provider will usually also have the same navigation layout, and therefore existing configurations can be used. As an example, **A&E Global Media** apps A&E, History, and FYI all use the same configuration, but Lifetime has a different set due to its layout.
 
-Like Lifetime, in some situations (such as a net new provider and app) a new configuration is needed for differing steps or additions to existing ones. To begin, it is necessary to tracki each one of the button presses to get to the live content, which in turn will yield what should be in a configuration. If it is similar to an existing one with just some slight changes, you could even just click `Clone` to get a copy of all its contents as a starting point.
+Like Lifetime, in some situations (such as a net new provider and app) a new configuration is needed for differing steps or additions to existing ones. To begin, it is necessary to track each one of the button presses to get to the live content, which in turn will yield what should be in a configuration. If it is similar to an existing one with just some slight changes, you could even just click `Clone` to get a copy of all its contents as a starting point.
 
 ![image](https://github.com/user-attachments/assets/ea3f44ae-6626-488f-ba8e-df540a22b15b)
 
