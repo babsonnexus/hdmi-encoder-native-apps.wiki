@@ -1,4 +1,4 @@
-After **ABDTuner** and/or **Roku Bridge** is/are in place and configured, there are only two items needed: the configurations/plug-ins and the stations.
+After **ABDTuner** and/or **Roku Bridge** is/are in place and properly set up, there are only two items needed: the configurations/plug-ins and the stations.
 
 * “Configurations” are how ADBTuner knows how to act, as are "Plug Ins" in Roku Bridge. They consist of simple files that contain coded instructions. Out of the box, ADBTuner and Roku Bridge have default approaches that work great with the deep linking method, but that is not what is needed here. Instead, a set of customized configurations/plug-ins have been made available for you.
 
