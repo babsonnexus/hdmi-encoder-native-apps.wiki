@@ -109,7 +109,7 @@ Otherwise, you can go about filling in the fields for the stations you are creat
 
 ![image](https://github.com/user-attachments/assets/eb2b95e7-7a1c-4c13-8e20-9074c89d467d)
 
-Then, once you add the station, edit it again to change the `URL or Identifier` to a number, that value being the number of times to go through the loop, if you are followed the process as shown above. After that, all you need to do is click `Preview` and confirm it is working as expected, making any adjustments to the configuration as necessary. Otherwise, it will be available in whatever tool you use the next time you update the m3u playlist.
+Then, once you add the station, edit it again to change the `URL or Identifier` to a number, that value being the number of times to go through the loop, if you are following the process as shown above. After that, all you need to do is click `Preview` and confirm it is working as expected, making any adjustments to the configuration as necessary. Otherwise, it will be available in whatever tool you use the next time you update the m3u playlist.
 
 ### Roku Bridge
 
