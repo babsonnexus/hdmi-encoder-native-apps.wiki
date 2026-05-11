@@ -1,4 +1,4 @@
-With everything setup, you are free to watch these stations in any outside tool like Channels DVR, VLC, and others. The capture tools provide the necessary playlist link with all the stations to do that integration:
+With everything setup, you are free to watch these stations in any downstream consumption program like Channels DVR, VLC, and others. The capture tools provide the necessary playlist link with all the stations to do that integration:
 
 ![image](https://github.com/user-attachments/assets/e704dd06-540e-498e-a73b-6a4f1c489172)
 
