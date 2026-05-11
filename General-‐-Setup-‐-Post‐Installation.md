@@ -42,7 +42,7 @@ With installation complete and everything in place, there are several required a
 
     ![image](https://github.com/user-attachments/assets/bcfce04d-35d0-4ede-a4a3-6491ec4644c4)
 
-    These waits are controlled by the “sleep” (ADBTuner) or "wait" (Roku Bridge) commands, with the value next to it being the number of seconds to hold on. The default values are conservative, which means they may be taking longer than necessary for safety reasons. You are free to adjust these sleep/wait times if you believe it will help speed up or slow down the process as necessary. Please see the warning [here]() about this, though, before proceeding.
+    These waits are controlled by the “sleep” (ADBTuner) or "wait" (Roku Bridge) commands, with the value next to it being the number of seconds to hold on. The default values are conservative, which means they may be taking longer than necessary for safety reasons. You are free to adjust these sleep/wait times if you believe it will help speed up or slow down the process as necessary. Please see the warning [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Adding-New) about this, though, before proceeding.
 
 6. **OPTIONAL:** Turn off displaying loading and navigating
 
