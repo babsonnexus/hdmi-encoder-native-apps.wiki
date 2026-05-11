@@ -36,7 +36,7 @@ _[COMING SOON, WIP]_
 
 3. **Stations**
 
-    Navigate to the stations files repository (**[ADBTuner](https://github.com/babsonnexus/hdmi_encoder_native_apps/tree/main/adbtuner_native/stations)** | **[Roku Bridge](https://github.com/babsonnexus/hdmi_encoder_native_apps/tree/main/roku_bridge/stations)**), select the one or ones you want (dependent upon which app collection you desire, as covered above), and then click the button to download the raw file:
+    Navigate to the stations files repository (**[ADBTuner](https://github.com/babsonnexus/hdmi_encoder_native_apps/tree/main/adbtuner_native/stations)** | **[Roku Bridge](https://github.com/babsonnexus/hdmi_encoder_native_apps/tree/main/roku_bridge_native/stations)**), select the one or ones you want (dependent upon which app collection you desire, as covered above), and then click the button to download the raw file:
 
     ![image](https://github.com/user-attachments/assets/49a843e6-3819-4a3a-9513-a8c6768d269f)
 
