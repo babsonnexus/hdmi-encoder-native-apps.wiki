@@ -118,7 +118,7 @@ The following stations list is valid as of 2026-05-11. All of this results more 
   * Xtreme Outdoor
 
 * **A&E Global Media - FYI Family**
-  * FYI _[Android TV Only]_
+  * FYI
  
 * **A&E Global Media - Lifetime Family**
   * Lifetime
