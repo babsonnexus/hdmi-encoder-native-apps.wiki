@@ -14,7 +14,7 @@ With both of these available in the proper locations and loaded, you will have a
 
 _[COMING SOON, WIP]_
 
-#### OPTION 2: Manual Import
+#### OPTION 2: Built-in Import
 
 1. **Configurations/Plug-ins**
 
