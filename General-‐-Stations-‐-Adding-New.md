@@ -18,7 +18,8 @@ Thus, for another subnet, the value would be `2` and the same configuration woul
 
 Like Lifetime, in some situations (such as a net new provider and app) a new configuration is needed for differing steps or additions to existing ones. To begin, it is necessary to track each one of the button presses to get to the live content, which in turn will yield what should be in a configuration. If it is similar to an existing one with just some slight changes, you could even just click `Clone` to get a copy of all its contents as a starting point.
 
-![image](https://github.com/user-attachments/assets/ea3f44ae-6626-488f-ba8e-df540a22b15b)
+![image](https://github.com/user-attachments/assets/5a0bd7eb-befd-4f3e-9543-5ef22665f479)
+![image](https://github.com/user-attachments/assets/55eb1e4c-4a33-40cf-9ba4-598573457d89)
 
 Most critical to this process is the the `uuid`. This is a randomly generated unique identifier, so we want to make sure we always have one that differs completely from the others. This is how ADBTuner knows that there are individual and differing configurations available. By doing the clone action, you technically don't have to worry about this because it automatically assigns a new `uuid`. However, for the purposes of this project and sharing, the preferred naming structure is `0AppPlay-####-0000-0000-APP000000000` where `####` is the station group numbering and `APP` is the app name, taking over extra zeros as needed. After that, no matter what you are looking to do, the steps are the same. Start off by modifying the `name` row so that it contains a value to represent the button presses that need to happen. This is how we ended up this things like:
 
