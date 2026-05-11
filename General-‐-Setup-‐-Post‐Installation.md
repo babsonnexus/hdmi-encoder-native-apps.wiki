@@ -10,11 +10,11 @@ With installation complete and everything in place, there are several required a
 
     In order to get the Gracenote ID, follow the directions [here](https://community.getchannels.com/t/gracenote-guide/45587/6).
 
-    You should also change the secondary station(s) on your PBS lineup to match what you have, as well as add other stations, if available. See directions [here]().
+    You should also change the secondary station(s) on your PBS lineup to match what you have, as well as add other stations, if available. See directions [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Adding-New).
 
 2. **OPTIONAL:** Modify the station numbers
 
-    The default station numbers are organized by providers, not purpose or any other logic. If you would like to change them, you are more than free to do so. There are other tools that can change the station numbers for you, too, as highlighted [here]().
+    The default station numbers are organized by providers, not purpose or any other logic. If you would like to change them, you are more than free to do so. There are other tools that can change the station numbers for you, too, as highlighted [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Watch).
 
     Just know that within ADBTuner, that you can also modify the display order through the `Sort Order` field. Roku Bridge does not currently have something like that, so you have to do the ordering from within the JSON file itself.
 
