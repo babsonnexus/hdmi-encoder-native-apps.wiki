@@ -11,3 +11,5 @@
 * **[Watch](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Watch)**
 
 * **[FAQ and Troubleshoot](https://github.com/babsonnexus/hdmi-encoder-native-apps/wiki/FAQ-and-Troubleshooting)**
+
+* **[Support](https://github.com/babsonnexus/hdmi-encoder-native-apps/wiki/Support)**
