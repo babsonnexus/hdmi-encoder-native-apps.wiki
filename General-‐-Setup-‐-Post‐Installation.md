@@ -6,7 +6,7 @@ With installation complete and everything in place, there are several required a
 
     ![image](https://github.com/user-attachments/assets/cd9928c7-d382-4957-85e0-4222fe616e67)
 
-    _[TO ADD: Roku Bridge image]_
+    ![image](https://github.com/user-attachments/assets/220115fb-0640-425c-a192-cd5e391f1284)
 
     In order to get the Gracenote ID, follow the directions [here](https://community.getchannels.com/t/gracenote-guide/45587/6).
 
@@ -42,13 +42,15 @@ With installation complete and everything in place, there are several required a
 
     ![image](https://github.com/user-attachments/assets/bcfce04d-35d0-4ede-a4a3-6491ec4644c4)
 
+    ![image](https://github.com/user-attachments/assets/beed616a-bf56-45a7-88eb-df36913d94be)
+
     These waits are controlled by the “sleep” (ADBTuner) or "wait" (Roku Bridge) commands, with the value next to it being the number of seconds to hold on. The default values are conservative, which means they may be taking longer than necessary for safety reasons. You are free to adjust these sleep/wait times if you believe it will help speed up or slow down the process as necessary. Please see the warning [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Adding-New) about this, though, before proceeding.
 
 6. **OPTIONAL:** Turn off displaying loading and navigating
 
     _**NOTE:** This requires a loaded configuration/plug-in or a cloning approach, not an imported/sync'ing one to do._
 
-    As shown in the GIF on the main page, by default, the loading of the app and the navigation steps to starting the stream are shown. This is recommended to stay that way because many of these stations will take a long time to load, including up to around 50 seconds. Some users and programs may interpret a spinning blankness to be an error and try to launch again, which would negate the sequence. However, if you are confident that is not an issue, you can turn this off.
+    As shown in the GIF on the main page, by default, the loading of the app and the navigation steps to starting the stream are shown. This is recommended to stay that way because many of these stations will take a long time to load, including up to around 50 seconds or even more. Some users and programs may interpret a spinning blankness to be an error and try to launch again, which would negate the sequence. However, if you are confident that is not an issue, you can turn this off.
 
     **ADBTuber**
 
@@ -63,4 +65,6 @@ With installation complete and everything in place, there are several required a
 
     **Roku Bridge**
 
-   _[COMING SOON]_
+    For each station, you can add a `Blanking Duration` to transmit a black screen while the actions still happen.
+
+    ![image](https://github.com/user-attachments/assets/c1ae7ed6-3489-47c8-8ad6-d8d323113f63)
