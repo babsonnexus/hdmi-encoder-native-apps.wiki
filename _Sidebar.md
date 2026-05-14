@@ -9,3 +9,5 @@
   * **[Adding New Stations](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Adding-New)**
 
 * **[Watch](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Watch)**
+
+* **[FAQ and Troubleshoot](https://github.com/babsonnexus/hdmi-encoder-native-apps/wiki/FAQ-and-Troubleshooting)**
