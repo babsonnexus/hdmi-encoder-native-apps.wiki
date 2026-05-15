@@ -1,4 +1,4 @@
-* **[HDMI Encoder Native Apps](https://github.com/babsonnexus/hdmi_encoder_native_apps/blob/main/README.md)**
+* **[HDMI Encoder Native Apps](https://github.com/babsonnexus/hdmi-encoder-native-apps/wiki)**
 
 * **[Available Stations](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Available)**
 
