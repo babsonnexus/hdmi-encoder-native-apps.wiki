@@ -4,7 +4,7 @@
 
 ### I launched a station, but it seemed to miss a step or the app didn’t respond as expected.
 
-   Many of these apps are not optimally built and can, on occasion, have a hiccup that causes a step to be missed or misfired. If this happens to you, just launch again. However, if the app has had a layout change, then a modification to its corresponding configuration may be necessary, so please open up an issue request.
+   Many of these apps are not optimally built and can, on occasion, have a hiccup that causes a step to be missed or misfired. If this happens to you, just launch again. However, if the app has had a layout change, then a modification to the cycle number or its corresponding configuration/plug-in may be necessary, so please open up an issue request.
 
 ### I still can't find an answer to by question/issue anywhere on the Wiki or repository...
 
