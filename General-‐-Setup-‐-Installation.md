@@ -4,15 +4,15 @@ After **ABDTuner** and/or **Roku Bridge** is/are in place and properly set up, t
 
 * The “stations” are the list of actual channels that you want to be able to launch. Each one is tied to a specific configuration/plug-in, hence why that step is important to complete first. Similar to configurations/plug-ins, stations are also just a simple file with all the pertinent details.
 
-With both of these available in the proper locations and loaded, you will have access to everything shown in this repository. There are two ways to approach this: using **OliveTin for Channels** or tool built-in importing. No matter the approach, you should end up with all or a subset of the stations.
+With both of these available in the proper locations and loaded, you will have access to everything shown in this repository, or whatever slice you might desire. There are two ways to approach this: using **OliveTin for Channels** or tool built-in importing. No matter the approach, you should end up with all or a subset of the stations.
 
    ![image](https://github.com/user-attachments/assets/789c86c9-43b2-4982-9a67-98e4ed7dde33)
 
-   _[TO ADD: ROKU BRIDGE IMAGE]_
+   ![image](https://github.com/user-attachments/assets/f7faac3c-203e-4379-9fd5-821af855ac81)
 
 #### OPTION 1: OliveTin for Channels
 
-_[COMING SOON, WIP]_
+_[CURRENTLY IN DEVELOPMENT]_
 
 #### OPTION 2: Built-in Import
 
@@ -32,15 +32,23 @@ _[COMING SOON, WIP]_
 
     **Roku Bridge**
 
-    _[COMING SOON]_
+    _[REQUESTED DEVELOPMENT]_
 
-3. **Stations**
+    Otherwise, you can manually import the plug-ins. Navigate to the [plug-ins files repository](https://github.com/babsonnexus/hdmi-encoder-native-apps/tree/main/roku_bridge_native/plugins), select the one or ones you want (dependent upon which app collection you desire), and then click the button to download the raw file:
+
+    ![image](https://github.com/user-attachments/assets/49a843e6-3819-4a3a-9513-a8c6768d269f)
+
+    After that, within Roku Bridge's interface, upload each plug-in one at a time.
+
+    ![image](https://github.com/user-attachments/assets/0b0e42de-1cd6-424c-bbbc-05247c0f8963)
+
+2. **Stations**
 
     Navigate to the stations files repository (**[ADBTuner](https://github.com/babsonnexus/hdmi_encoder_native_apps/tree/main/adbtuner_native/stations)** | **[Roku Bridge](https://github.com/babsonnexus/hdmi_encoder_native_apps/tree/main/roku_bridge_native/stations)**), select the one or ones you want (dependent upon which app collection you desire), and then click the button to download the raw file:
 
     ![image](https://github.com/user-attachments/assets/49a843e6-3819-4a3a-9513-a8c6768d269f)
 
-    Once you have the ones you want, you'll need to get them into the appropriate program.
+    Once you have the ones you want, you'll need to get them into the appropriate program. Successfully importing will result in the stations as shown above.
 
     **ADBTuner**
 
@@ -52,8 +60,16 @@ _[COMING SOON, WIP]_
 
     ![image](https://github.com/user-attachments/assets/4adec1e8-f91f-4b3a-8868-5585b5dfa274)
 
-    Successfully importing will result in the stations as shown above.
-
     **Roku Bridge**
 
-    _[COMING SOON]_
+    _[REQUESTED DEVELOPMENT]_
+
+    You can also just add the stations to your existing setup using the Backup & Restore method.
+
+    ![image](https://github.com/user-attachments/assets/b240000b-e46c-4b5b-97f1-518e26335110)
+
+    Do a backup and you will get the configuration JSON file. Modify this, and you will be able to copy and paste the contents of the station file(s) into this one.
+
+    ![image](https://github.com/user-attachments/assets/9c8ad0d9-bcdc-4132-80d6-59300e9f4878)
+
+    After doing so and saving, upload to replace your existing configuration. _**NOTE:** This is also a method you can you to change the station display order or do any other types of mass edits, if so desired._
