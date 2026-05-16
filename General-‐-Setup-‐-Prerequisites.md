@@ -30,7 +30,7 @@ In order to implement this solution, there are many things you are going to need
 
     On your Android TV dongle(s), you need to turn on “Developer Mode” and, within “Developer Mode”, make sure USB debugging is made available. How to do this varies a bit by device and Android version, but generic directions can be found [here](https://developer.android.com/studio/debug/dev-options).
 
-    Similarly, on Roku devices, navigate to `Settings > System > Advanced system settings > Control by mobile apps` and make sure that "Network access" is set to Default or Permissive. 
+    Similarly, on Roku devices, navigate to `Settings > System > Advanced system settings > Control by mobile apps` and make sure that "Network access" is set to `Permissive`. 
 
 5. **Install and Setup Apps**
 
