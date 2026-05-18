@@ -12,7 +12,7 @@ The critical difference between these stations is an area for a certain repeatin
 
 ![image](https://github.com/user-attachments/assets/a47555df-96fb-4b99-b7b4-29139eed1d8c)
 
-In the case of PBS, all we need for a new station is the same configuration, but with the ADBTuner `URL or Identifier` or Roku Bridge `Plugin List Position` field set to the number of times we want to go through the loop.
+In the case of PBS, all we need for a new station is the same configuration/plug-in, but with the ADBTuner `URL or Identifier` or Roku Bridge `Plugin List Position` field set to the number of times we want to go through the loop.
 
 ![image](https://github.com/user-attachments/assets/e2beb4e5-89fc-42dd-b615-bd2c65f16ddd)
 
