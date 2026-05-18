@@ -52,7 +52,7 @@ With installation complete and everything in place, there are several required a
 
     As shown in the GIF on the main page, by default, the loading of the app and the navigation steps to starting the stream are shown. This is recommended to stay that way because many of these stations will take a long time to load, including up to around 50 seconds or even more. Some users and programs may interpret a spinning blankness to be an error and try to launch again, which would negate the sequence. However, if you are confident that is not an issue, you can turn this off.
 
-    **ADBTuber**
+    **ADBTuner**
 
     ![image](https://github.com/user-attachments/assets/c6213100-073a-4abd-a224-b9417b70b83d)
 
