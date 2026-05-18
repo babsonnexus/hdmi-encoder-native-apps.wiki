@@ -42,7 +42,7 @@ Details for everything can be found in the Wiki:
 
 * **[Watch](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Watch)**
 
-### Further Reading and FAQ / Troubleshooting
+### Further Reading
 
 The video below covers much of the material discussed here, but can provide a visual component to follow along with, as well:
 
