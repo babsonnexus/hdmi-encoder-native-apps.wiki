@@ -16,7 +16,7 @@
 
     ![image](https://github.com/user-attachments/assets/49a843e6-3819-4a3a-9513-a8c6768d269f)
 
-    Once you have the ones you want, you'll need to get them into the appropriate program. Successfully importing will result in the stations as shown above.
+    Once you have the ones you want, you'll need to get them into the appropriate program.
 
     _[REQUESTED DEVELOPMENT]_
 
