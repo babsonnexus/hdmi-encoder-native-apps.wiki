@@ -7,6 +7,7 @@ On the `Configurations` page in the ADBTuner webpage, there is a section for imp
 Put `https://github.com/babsonnexus/hdmi_encoder_native_apps` in there and click `Import`. After that, you should end up with something like this:
 
 ![image](https://github.com/user-attachments/assets/a2c872b3-eb02-4ed1-86f7-8b0089071f4d)
+
 Note the `Auto-update repositories every` setting. This means that as Configurations are modified and/or added to this repository, they will be automatically downloaded and loaded into your Container.
 
 ## Stations
