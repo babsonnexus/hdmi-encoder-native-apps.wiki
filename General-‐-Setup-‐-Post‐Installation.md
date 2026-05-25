@@ -36,9 +36,9 @@ With installation complete and everything in place, there are several required a
 
 5. **OPTIONAL:** Adjust step times
 
-    _**NOTE:** This requires a loaded configuration/plug-in or a cloning approach, not an imported/sync'ing one to do._
+    _**NOTE:** This requires a loaded configuration/plugin or a cloning approach, not an imported/sync'ing one to do._
 
-    Within the configurations/plug-ins, all of the various steps are shown, such as move up, down, left, right, hitting center, and others. Although these commands can be put in back-to-back, that is how a machine with no restraints would act. These apps expect a person with human reaction speeds. As such, various waits have been put in between steps to allow for this, as well as make sure certain screens load.
+    Within the configurations/plugins, all of the various steps are shown, such as move up, down, left, right, hitting center, and others. Although these commands can be put in back-to-back, that is how a machine with no restraints would act. These apps expect a person with human reaction speeds. As such, various waits have been put in between steps to allow for this, as well as make sure certain screens load.
 
     ![image](https://github.com/user-attachments/assets/bcfce04d-35d0-4ede-a4a3-6491ec4644c4)
 
@@ -48,7 +48,7 @@ With installation complete and everything in place, there are several required a
 
 6. **OPTIONAL:** Turn off displaying loading and navigating
 
-    _**NOTE:** This requires a loaded configuration/plug-in or a cloning approach, not an imported/sync'ing one to do._
+    _**NOTE:** This requires a loaded configuration/plugin or a cloning approach, not an imported/sync'ing one to do._
 
     As shown in the GIF on the main page, by default, the loading of the app and the navigation steps to starting the stream are shown. This is recommended to stay that way because many of these stations will take a long time to load, including up to around 50 seconds or even more. Some users and programs may interpret a spinning blankness to be an error and try to launch again, which would negate the sequence. However, if you are confident that is not an issue, you can turn this off.
 
