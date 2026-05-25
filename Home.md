@@ -30,6 +30,8 @@ On the other hand, without one of those MVPD providers or a situation where thei
 
 ### Information, Installation, and Setup
 
+![image](https://raw.githubusercontent.com/babsonnexus/hdmi-encoder-native-apps/refs/heads/main/.gitfiles/HDMI%20Enconder%20Native%20Apps%20Logo.png)
+
 Details for everything can be found in the Wiki:
 
 * **[Available Stations](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Available)**
