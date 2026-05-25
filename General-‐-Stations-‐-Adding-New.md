@@ -1,6 +1,6 @@
 In order to add a new station, we need to understand if it's within an existing app, or a new one. In the latter situation, it will also depend upon what steps are required to get to the live content and start playing.
 
-Let's look at a situation like with the PBS subnets. Each of the apps has a configuration/plug-in already set up with its steps, and this is what is assigned to those stations.
+Let's look at a situation like with the PBS subnets. Each of the apps has a configuration/plugin already set up with its steps, and this is what is assigned to those stations.
 
 ![image](https://github.com/user-attachments/assets/d9657bfe-4d0a-4df5-88dc-1c95620f6841)
 
@@ -12,15 +12,15 @@ The critical difference between these stations is an area for a certain repeatin
 
 ![image](https://github.com/user-attachments/assets/a47555df-96fb-4b99-b7b4-29139eed1d8c)
 
-In the case of PBS, all we need for a new station is the same configuration/plug-in, but with the ADBTuner `URL or Identifier` or Roku Bridge `Plugin List Position` field set to the number of times we want to go through the loop.
+In the case of PBS, all we need for a new station is the same configuration/plugin, but with the ADBTuner `URL or Identifier` or Roku Bridge `Plugin List Position` field set to the number of times we want to go through the loop.
 
 ![image](https://github.com/user-attachments/assets/e2beb4e5-89fc-42dd-b615-bd2c65f16ddd)
 
 ![image](https://github.com/user-attachments/assets/183dedab-4012-4d20-ac06-2d1dd2d15e06)
 
-Thus, for another subnet, the number would be the next value. This is also true among many other cases where the existing configurations/plug-ins can be used, even if they have extra steps. For instance, **AMC** on ADBTuner uses the same configuration and settings as **A&E** even though technically the first step of pressing `Up` is unnecessary. More aptly, a different app from the same provider will usually also have the same navigation layout, and therefore existing configurations/plug-ins can be used. As an example, **A&E Global Media** apps A&E, History, and FYI all use the same configuration/plug-in, but Lifetime has a different set due to its layout.
+Thus, for another subnet, the number would be the next value. This is also true among many other cases where the existing configurations/plugins can be used, even if they have extra steps. For instance, **AMC** on ADBTuner uses the same configuration and settings as **A&E** even though technically the first step of pressing `Up` is unnecessary. More aptly, a different app from the same provider will usually also have the same navigation layout, and therefore existing configurations/plugins can be used. As an example, **A&E Global Media** apps A&E, History, and FYI all use the same configuration/plugin, but Lifetime has a different set due to its layout.
 
-Like Lifetime, in some situations (such as a net new provider and app) a new configuration/plug-in is needed for differing steps or additions to existing ones. To begin, it is necessary to track each one of the button presses to get to the live content, which in turn will yield what should be in a configuration.
+Like Lifetime, in some situations (such as a net new provider and app) a new configuration/plugin is needed for differing steps or additions to existing ones. To begin, it is necessary to track each one of the button presses to get to the live content, which in turn will yield what should be in a configuration.
 
 If the new necessary actions are similar to an existing one with just some slight changes, in ADBTuner you could just click `Clone` to get a copy of all its contents as a starting point.
 
@@ -29,7 +29,7 @@ If the new necessary actions are similar to an existing one with just some sligh
 
 Most critical to this process is the the `uuid`. This is a randomly generated unique identifier, so we want to make sure we always have one that differs completely from the others. This is how ADBTuner knows that there are individual and differing configurations available. By doing the clone action, you technically don't have to worry about this because it automatically assigns a new `uuid`.
 
-Roku Bridge does not have a comparable function, but you can just edit a plug-in in any text editor (although preferably a Python editor like Visual Studios) as a starting point.
+Roku Bridge does not have a comparable function, but you can just edit a plugin in any text editor (although preferably a Python editor like Visual Studios) as a starting point.
 
 ![image](https://github.com/user-attachments/assets/e55d2054-37d6-489b-adf8-8884592de843)
 
@@ -122,7 +122,7 @@ In the end, though, we’ll end up with a new configuration that looks like this
 }
 ```
 
-... or a new plug-in like this:
+... or a new plugin like this:
 
 ```
 # HDMI Encode Native Apps - Roku Bridge
@@ -171,7 +171,7 @@ class AppPlay_1400_0000_0000_PBS000000000(BaseAppPlugin):
         return sequence
 ```
 
-Save the configuration/plug-in, upload it if necessary, and then it will be available to select with the new station you make.
+Save the configuration/plugin, upload it if necessary, and then it will be available to select with the new station you make.
 
 ![image](https://github.com/user-attachments/assets/517cb0b2-620b-4fcb-a775-c368758f1d88)
 
@@ -187,6 +187,6 @@ With that, you can go about filling in the fields for the stations you are creat
 
 ![image](https://github.com/user-attachments/assets/eb2b95e7-7a1c-4c13-8e20-9074c89d467d)
 
-Then, once you add the station, edit it again to change the `URL or Identifier` to a number, that value being the number of times to go through the loop, if you are following the process as shown above. Roku Bridge accepts numbers out of the box, but will not save a zero. The plug-ins have been written to assuming no value is equal to zero.
+Then, once you add the station, edit it again to change the `URL or Identifier` to a number, that value being the number of times to go through the loop, if you are following the process as shown above. Roku Bridge accepts numbers out of the box, but will not save a zero. The plugins have been written to assuming no value is equal to zero.
 
-After that, all you need to do is click `Preview` in ADBTuner or run `Live TV Preview` in Roku Bridge and confirm it is working as expected, making any adjustments to the configuration/plug-in as necessary. Otherwise, it will be available in whatever tool you use the next time you update the m3u playlist.
+After that, all you need to do is click `Preview` in ADBTuner or run `Live TV Preview` in Roku Bridge and confirm it is working as expected, making any adjustments to the configuration/plugin as necessary. Otherwise, it will be available in whatever tool you use the next time you update the m3u playlist.
