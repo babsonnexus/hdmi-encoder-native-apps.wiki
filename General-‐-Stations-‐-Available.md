@@ -16,8 +16,8 @@ The following stations list is valid as of **2026-05-11**.
   * Universo (East and West)
 
 * **Versant**
-  * MS NOW _[Roku Only]_
-  * CNBC _[Roku Only]_
+  * MS NOW
+  * CNBC
 
 * **CBS/Paramount/Skydance**
   * Local CBS
@@ -138,7 +138,7 @@ Additional details are discussed elsewhere, but of note:
 
 * NBC/Comcast has additional stations available depending upon your physical location and station provider, but the number and which ones is completely variable. As such, listings have not been included for those, but the existing configuration/plugin can be easily reused with just a variable selection.
 
-* When NBC/Comcast spun off Versant for stations like MS NOW, CNBC, USA, SyFy, etcetera, they also moved into their own apps. Unfortunately, those apps on Android TV appear to suffer from poor engineering and either cannot log in, cannot remember TVE credentials, crash on a regular basis, or some combination thereof and other issues. Also, some are missing entirely from Roku. Due to these situations, many stations are being excluded at this time.
+* When NBC/Comcast spun off Versant for stations like MS NOW, CNBC, USA, SyFy, etcetera, they also moved into their own apps. Unfortunately, some of those apps appear to suffer from poor engineering and either cannot log in, cannot remember TVE credentials, crash on a regular basis, or some combination thereof and other issues, or they are missing entirely. Due to these situations, many stations are being excluded at this time.
 
 * ABC/Disney retired all their native TVE apps in 2024 (aside from ESPN), as did CBS/Paramount/Skydance minus the core CBS app and the VH1/BET apps on Roku (although the latter may be eliminated in the near future). As such, it is not possible to get those providers' stations using this method unless you have a cable/OTT app with them. Without something like that, it's recommended to use **[PrismCast](https://github.com/hjdhjd/prismcast)** for these stations.
 
