@@ -16,7 +16,7 @@ With installation complete and everything in place, there are several required a
 
     The default station numbers are organized by providers, not purpose or any other logic. If you would like to change them, you are more than free to do so. There are other tools that can change the station numbers for you, too, as highlighted [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Watch).
 
-    Just know that within ADBTuner, that you can also modify the display order through the `Sort Order` field. Roku Bridge does not currently have something like that, so you have to do the ordering from within the JSON file itself.
+    Just know that within ADBTuner, that you can also modify the display order through the `Sort Order` field. Roku Bridge does not currently have something like that, so you have to do the ordering from within its configuration file itself.
 
 3. **OPTIONAL:** Delete stations you don’t want
 
