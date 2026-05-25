@@ -40,6 +40,8 @@ In order to implement this solution, there are many things you are going to need
     * MS NOW
     * CNBC
     * CBS
+    * VH1 _[Roku Only]_
+    * BET _[Roku Only]_
     * FoxOne
     * PBS
     * PBS Kids _[Not needed on Roku]_
