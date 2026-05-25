@@ -37,8 +37,8 @@ In order to implement this solution, there are many things you are going to need
     On each dongle, you will need to install all or a subset of the following native apps, contingent on which of the [stations](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Available) you want:
 
     * NBC
-    * MS NOW _[Roku Only]_
-    * CNBC _[Roku Only]_
+    * MS NOW
+    * CNBC
     * CBS
     * FoxOne
     * PBS
