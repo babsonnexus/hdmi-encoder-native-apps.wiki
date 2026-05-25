@@ -1,8 +1,8 @@
-After **ABDTuner** and/or **Roku Bridge** is/are in place and properly set up, there are only two items needed: the configurations/plug-ins and the stations.
+After **ABDTuner** and/or **Roku Bridge** is/are in place and properly set up, there are only two items needed: the configurations/plugins and the stations.
 
-* “Configurations” are how ADBTuner knows how to act, as are "Plug Ins" in Roku Bridge. They consist of simple files that contain coded instructions. Out of the box, ADBTuner and Roku Bridge have default approaches that work great with the deep linking method, but that is not what is needed here. Instead, a set of customized configurations/plug-ins have been made available for you.
+* “Configurations” are how ADBTuner knows how to act, as are "Plug Ins" in Roku Bridge. They consist of simple files that contain coded instructions. Out of the box, ADBTuner and Roku Bridge have default approaches that work great with the deep linking method, but that is not what is needed here. Instead, a set of customized configurations/plugins have been made available for you.
 
-* The “stations” are the list of actual channels that you want to be able to launch. Each one is tied to a specific configuration/plug-in, hence why that step is important to complete first. Similar to configurations/plug-ins, stations are also just a simple file with all the pertinent details.
+* The “stations” are the list of actual channels that you want to be able to launch. Each one is tied to a specific configuration/plugin, hence why that step is important to complete first. Similar to configurations/plugins, stations are also just a simple file with all the pertinent details.
 
 With both of these available in the proper locations and loaded, you will have access to everything shown in this repository, or whatever slice you might desire. There are two ways to approach this: using **OliveTin for Channels** or tool built-in importing. No matter the approach, you should end up with all or a subset of the stations.
 
@@ -12,11 +12,27 @@ With both of these available in the proper locations and loaded, you will have a
 
 #### OPTION 1: OliveTin for Channels
 
-_[CURRENTLY IN DEVELOPMENT]_
+Under `Project One-Click` are selections for deploying the configurations and stations. For Android TV/ADBTuner, there is this one:
+
+![image](https://github.com/user-attachments/assets/5e927b81-2805-44da-9783-94d8a39cf4fa)
+
+And for Roku/Roku Bridge, this one is available:
+
+_[COMING SOON]_
+
+With these, you can either deploy to an existing ADBTuner/Roku Bridge installation, or use it to create a new new one. Either way, you select which app-associated stations you want from a dropdown list.
+
+![image](https://github.com/user-attachments/assets/fa81d042-a427-4432-9bd0-34467ec98d4f)
+
+It is recommended to deploy "ALL" to get everything, but you can choose individual providers per app. You can also at first deploy everything and then use the `NATIVE_REMOVE` function to delete an app and the stations associated with them.
+
+![image](https://github.com/user-attachments/assets/89384dc3-d3a5-40f8-9054-fdcae7b5e4c5)
+
+This deployment method also automatically links all the configuration/plugins, as described below, whether you are using a specific one or not.
 
 #### OPTION 2: Built-in Import
 
-1. **Configurations/Plug-ins**
+1. **Configurations/Plugins**
 
     **ADBTuner**
 
@@ -32,15 +48,15 @@ _[CURRENTLY IN DEVELOPMENT]_
 
     **Roku Bridge**
 
-    _[REQUESTED DEVELOPMENT]_
+    Roku Bridge offers a simple way to get all the plugins under the `Plugin Management` area.
 
-    Otherwise, you can manually import the plug-ins. Navigate to the [plug-ins files repository](https://github.com/babsonnexus/hdmi-encoder-native-apps/tree/main/roku_bridge_native/plugins), select the one or ones you want (dependent upon which app collection you desire), and then click the button to download the raw file:
+    ![image](https://github.com/user-attachments/assets/37b63818-9917-4a8e-8907-5faf8a5a311a)
+
+    Here, you can just click `Sync Plugins from Repo` and they will automatically be added to the program. Otherwise, you can manually import the plugins. Navigate to the [plugins files repository](https://github.com/babsonnexus/hdmi-encoder-native-apps/tree/main/roku_bridge_native/plugins), select the one or ones you want (dependent upon which app collection you desire), and then click the button to download the raw file:
 
     ![image](https://github.com/user-attachments/assets/49a843e6-3819-4a3a-9513-a8c6768d269f)
 
-    After that, within Roku Bridge's interface, upload each plug-in one at a time.
-
-    ![image](https://github.com/user-attachments/assets/0b0e42de-1cd6-424c-bbbc-05247c0f8963)
+    After that, within Roku Bridge's interface, upload each plugin one at a time with the `Upload Plugin` button as shown above.
 
 2. **Stations**
 
