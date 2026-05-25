@@ -10,17 +10,17 @@ In order to implement this solution, there are many things you are going to need
 
 2. **In Docker, deploy HDMI Capture container(s)**
 
-    Depending upon which streaming dongles you want to use, you will need to deploy one or both of the following. Users who have deployed **[OliveTin for Channels]( https://community.getchannels.com/t/43380)** (including its core component **[Project One-Click](https://community.getchannels.com/t/39669)**), can use that, instead, to simplify the process.
+    Depending upon which streaming dongles you want to use, you will need to deploy one or both of the following. Users who have deployed **[OliveTin for Channels]( https://community.getchannels.com/t/43380)** (including its core component **[Project One-Click](https://community.getchannels.com/t/39669)**), can use that, instead, to simplify the process. Otherwise, follow the directions on the pages linked below. Note that it's recommended to be on specific tags (in parenthesis) to make sure you have all the functions that this solution is based upon.
 
-    * **Android TV:** Follow the directions on the **[ADBTuner](https://adbtuner.github.io)** page. Note that it's recommended to be on the `development` tag of ADBTuner to make sure you have all the functions that this solution is based upon.
+    * **Android TV:**  [ADBTuner](https://adbtuner.github.io) (`development`)
 
-    * **Roku:** Follow the directions on the **[Roku Bridge](https://tuner.ct.ws/)** page.
+    * **Roku:** [Roku Bridge](https://tuner.ct.ws/) (`HDMI-Encoder`)
 
 3. **Purchase Equipment**
 
     You are going to need the following:
 
-    * A modern HDMI Encoder. It is specifically recommended to get a “LinkPi” one, many of which can be found [here](https://www.youyeetoo.com/search/?Keyword=hdmi+encoder&Sort=5a&page=3). These start at around US$100 and can go over US$1000 completely as a function of power and number of HDMI ports for processing. When a port is in use, only one thing can run on it. Thus, if you are only going to watch/record one thing at a time, a single port might be all you need. But should you think you’ll watch/record four things at a time, you’ll want to invest in more expensive models or buy multiple singles over time.
+    * A modern HDMI Encoder. It's specifically recommended to get a “LinkPi” one, many of which can be found [here](https://www.youyeetoo.com/search/?Keyword=hdmi+encoder&Sort=5a&page=3). These start at around US$100 and can go over US$1000 completely as a function of power and number of HDMI ports for processing. When a port is in use, only one thing can run on it. Thus, if you are only going to watch/record one thing at a time, a single port might be all you need. But should you think you’ll watch/record four things at a time, you’ll want to invest in more expensive models or buy multiple singles over time. Do note that some of these have USB ports that can be converted into HDMI ports with [simple, inexpensive devices](https://www.amazon.com/dp/B0FW3K52JL).
 
     * An Android TV and/or Roku streaming dongle for each of those HDMI ports, which range in price from around $20 to $150. They do not have to be the same brand and, again, can be switched out as needed. Most of these have limited space, so that can also control which apps you are able to install during that step. Storage is expandable, but again this is more costs, so it is completely up to you how far you want to go, or if you want to do more in the future.
 
