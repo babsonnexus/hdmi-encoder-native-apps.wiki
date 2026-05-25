@@ -4,7 +4,7 @@ Unfortunately, some apps will log you out if you haven’t launched them within 
 
 ### I launched a station, but it seemed to miss a step or the app didn’t respond as expected.
 
-Many of these apps are not optimally built and can, on occasion, have a hiccup that causes a step to be missed or misfired. If this happens to you, just launch again. However, if the app has had a layout change, then a modification to the cycle number or its corresponding configuration/plug-in may be necessary, so please open up an issue request.
+Many of these apps are not optimally built and can, on occasion, have a hiccup that causes a step to be missed or misfired. If this happens to you, just launch again. However, if the app has had a layout change, then a modification to the cycle number or its corresponding configuration/plugin may be necessary, so please open up an issue request.
 
 ### I'm having trouble getting apps to load, login, and/or play stations.
 
