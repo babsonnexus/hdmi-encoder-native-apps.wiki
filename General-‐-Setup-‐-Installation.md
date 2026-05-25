@@ -13,6 +13,6 @@ With both of these available in the proper locations and loaded, you will have a
 
 No matter the approach, you should end up with all or a subset of the stations.
 
-   ![image](https://github.com/user-attachments/assets/789c86c9-43b2-4982-9a67-98e4ed7dde33)
+   ![image](https://github.com/user-attachments/assets/2d6b5769-8e9d-402f-8ce2-7ffa67a001f2)
 
    ![image](https://github.com/user-attachments/assets/f7faac3c-203e-4379-9fd5-821af855ac81)
