@@ -2,7 +2,7 @@ Deploying this solution results in more than a hundred stations over many provid
 
 The following stations list is valid as of **2026-05-11**.
 
-* **NBC/Comcast**
+* **NBC / Comcast**
   * Local NBC
   * NBC News NOW
   * NBC Sports
@@ -19,7 +19,7 @@ The following stations list is valid as of **2026-05-11**.
   * MS NOW
   * CNBC
 
-* **CBS/Paramount/Skydance**
+* **CBS / Paramount / Skydance**
   * Local CBS
   * CBS News
   * CBS Sports
@@ -35,6 +35,21 @@ The following stations list is valid as of **2026-05-11**.
   * CBS News Los Angeles
   * VH1 _[Roku Only]_
   * BET _[Roku Only]_
+
+* **ABC / ESPN / Disney**
+  * ESPN
+  * ESPN2
+  * ESPNU
+  * SEC Network
+  * ACC Network
+  * ESPNews
+  * ESPN Deportes
+  * Glee
+  * Disney Animated Classics
+  * Disney Throwbacks
+  * The Simpsons
+  * ABC News Live
+  * Disney Playtime
 
 * **Fox**
   * Local Fox
@@ -54,15 +69,6 @@ The following stations list is valid as of **2026-05-11**.
   * Local PBS
   * Local PBS Subnet(s)
   * PBS Kids
-
-* **ESPN**
-  * ESPN
-  * ESPN2
-  * ESPNU
-  * SEC Network
-  * ACC Network
-  * ESPNews
-  * ESPN Deportes
 
 * **NFL**
   * NFL Network
@@ -140,7 +146,7 @@ Additional details are discussed elsewhere, but of note:
 
 * When NBC/Comcast spun off Versant for stations like MS NOW, CNBC, USA, SyFy, etcetera, they also moved into their own apps. Unfortunately, some of those apps appear to suffer from poor engineering and either cannot log in, cannot remember TVE credentials, crash on a regular basis, or some combination thereof and other issues, or they are missing entirely. Due to these situations, many stations are being excluded at this time.
 
-* ABC/Disney retired all their native TVE apps in 2024 (aside from ESPN), as did CBS/Paramount/Skydance minus the core CBS app and the VH1/BET apps on Roku (although the latter may be eliminated in the near future). As such, it is not possible to get those providers' stations using this method unless you have a cable/OTT app with them. Without something like that, it's recommended to use **[PrismCast](https://github.com/hjdhjd/prismcast)** for these stations.
+* ABC/Disney retired all their native TVE apps in 2024 (aside from ESPN and some custom streams on Disney+), as did CBS/Paramount/Skydance minus the core CBS app and the VH1/BET apps on Roku (although the latter may be eliminated in the near future). As such, it is not possible to get those providers' stations using this method unless you have a cable/OTT app with them. Without something like that, it's recommended to use **[PrismCast](https://github.com/hjdhjd/prismcast)** for these stations.
 
 * Fox has additional exclusive stations for FoxOne subscribers. Much like with NBC, the existing configuration/plugin can be used in order to have those.
 
