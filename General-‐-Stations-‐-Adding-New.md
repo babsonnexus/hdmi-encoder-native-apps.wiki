@@ -68,7 +68,7 @@ Further, as noted before, you can (and should) also use loops, which is what wou
 
 Note the `sleep` and `wait` shown, which is the pause between button presses. Some apps may require more or less time depending upon how responsive they are. Generally, we want to be more careful than what is necessary.
 
-_**WARNING:** For ADBTuner, the total time, including app startup, must be less than 60 seconds. If it takes more time, the program assumes the process failed and releases the tuner. Make sure your total process time stays well below this threshold to be safe, leaving plenty of contingency in case there are any hiccups. Roku Bridge doesn't have this limitation, and due to Roku's architecture, some of the stations already take well beyond this length._
+_**WARNING:** For ADBTuner, the total time, including app startup, should be less than 60 seconds. If it takes more time, the program may assume the process failed and releases the tuner. Although this has been addressed in recent versions, it's still generally recommended to make sure your total process time stays well below this threshold to be safe, leaving plenty of contingency in case there are any hiccups. Roku Bridge doesn't have this limitation, and due to Roku's architecture, some of the stations already take well beyond this length._
 
 In the end, though, we’ll end up with a new configuration that looks like this...
 
