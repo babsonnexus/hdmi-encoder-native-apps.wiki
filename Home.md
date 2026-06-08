@@ -52,7 +52,7 @@ Details for everything can be found in the Wiki:
 
 The video below covers much of the material discussed here, but can provide a visual component to follow along with, as well:
 
-_[VIDEO COMING SOON]_
+[![image](https://github.com/user-attachments/assets/4f1c4c4b-74d0-44c1-9e77-e4a5e07b9f3b)](https://www.youtube.com/watch?v=ZKCWupqysoA)
 
 Otherwise, perhaps [one of these](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/FAQ-and-Troubleshooting) can answer your query...
 
