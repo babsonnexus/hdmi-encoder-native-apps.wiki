@@ -14,4 +14,4 @@ These apps are particularly sensitive to network-level ad-blockers like [Pi-hole
 
 ### I still can't find an answer to by question/issue anywhere on the Wiki or repository...
 
-If you still need additional assistance, please join the conversation [here]().
+If you still need additional assistance, please join the conversation [here](https://community.getchannels.com/t/46526).
