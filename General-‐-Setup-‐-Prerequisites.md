@@ -54,6 +54,7 @@ In order to implement this solution, there are many things you are going to need
     * TNT
     * truTV
     * TCM _[Roku Only]_
+    * HBO Max _[Uses "Deep Linking" method]_
     * A&E
     * History
     * FYI
