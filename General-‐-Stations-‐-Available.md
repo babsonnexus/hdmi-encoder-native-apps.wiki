@@ -1,6 +1,6 @@
 Deploying this solution results in more than a hundred stations over many providers and apps. While this is what is available through this repository, that would not stop you from being able to get additional stations through existing and other apps, as discussed [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Adding-New).
 
-The following stations list is valid as of **2026-06-10**.
+The following stations list is valid as of **2026-07-03**.
 
 * **NBC / Comcast**
   * Local NBC
@@ -22,9 +22,9 @@ The following stations list is valid as of **2026-06-10**.
 * **CBS / Paramount / Skydance**
   * Local CBS
   * CBS News
-  * CBS Sports
+  * CBS Sports HQ
   * 48 Hours
-  * Judge Judy
+  * <strike>Judge Judy</strike> [REMOVED 2026-07-03]
   * Hot Bench
   * Golazo! Network
   * Inside Edition
@@ -32,9 +32,23 @@ The following stations list is valid as of **2026-06-10**.
   * Entertainment Tonight (ET)
   * UEFA Champions League
   * Car Chase
+  * CBS News New York
   * CBS News Los Angeles
+  * CBS News Baltimore
+  * CBS News Bay Area
+  * CBS News Boston
+  * CBS News Chicago
+  * CBS News Colorado
+  * CBS News Detroit
+  * CBS News Miami
+  * CBS News Minnesota
+  * CBS News Philadelphia
+  * CBS News Pittsburgh
+  * CBS News Sacramento
+  * CBS News Texas
   * VH1 _[Roku Only]_
   * BET _[Roku Only]_
+  * CBS Sports Network
 
 * **ABC / ESPN / Disney**
   * ESPN
