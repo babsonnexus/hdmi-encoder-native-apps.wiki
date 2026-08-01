@@ -59,8 +59,8 @@ The following stations list is valid as of **2026-08-01**.
   * ESPNews
   * ESPN Deportes
   * NFL Network (ESPN+)
-  * Glee
-  * Disney Animated Classics
+  * Disney Princesses
+  * Pixar
   * Disney Throwbacks
   * The Simpsons
   * ABC News Live
