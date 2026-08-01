@@ -1,6 +1,6 @@
 Deploying this solution results in more than a hundred stations over many providers and apps. While this is what is available through this repository, that would not stop you from being able to get additional stations through existing and other apps, as discussed [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Adding-New).
 
-The following stations list is valid as of **2026-07-29**.
+The following stations list is valid as of **2026-08-01**.
 
 * **NBC / Comcast**
   * Local NBC
@@ -58,6 +58,7 @@ The following stations list is valid as of **2026-07-29**.
   * ACC Network
   * ESPNews
   * ESPN Deportes
+  * NFL Network (ESPN+)
   * Glee
   * Disney Animated Classics
   * Disney Throwbacks
@@ -172,7 +173,5 @@ Additional details are discussed elsewhere, but of note:
 * Fox has additional exclusive stations for FoxOne subscribers. Much like with NBC, the existing configuration/plugin can be used in order to have those.
 
 * PBS is the most variable as the number of subnets and which ones changes considerably market-to-market. The included configuration and stations can be used as the basis for getting the remaining subnets.
-
-* ESPN now owns NFL Network. It is highly likely in the future that NFL Network and Channel will be completely integrated into the ESPN app, necessitating an update for that app and its stations.
 
 * Other users may submit their own configurations/plugins and/or app-based stations for some of the listed above and others they may create, and those will be added to the base model. Should that occur, and you want those stations, you will need to do an update as outlined elsewhere.
