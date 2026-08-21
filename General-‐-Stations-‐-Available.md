@@ -1,6 +1,6 @@
 Deploying this solution results in more than a hundred stations over many providers and apps. While this is what is available through this repository, that would not stop you from being able to get additional stations through existing and other apps, as discussed [here](https://github.com/babsonnexus/hdmi_encoder_native_apps/wiki/General-%E2%80%90-Stations-%E2%80%90-Adding-New).
 
-The following stations list is valid as of **2026-08-01**.
+The following stations list is valid as of **2026-08-21**.
 
 * **NBC / Comcast**
   * Local NBC
@@ -46,8 +46,6 @@ The following stations list is valid as of **2026-08-01**.
   * CBS News Pittsburgh
   * CBS News Sacramento
   * CBS News Texas
-  * VH1 _[Roku Only]_
-  * BET _[Roku Only]_
   * CBS Sports Network
 
 * **ABC / ESPN / Disney**
@@ -58,7 +56,7 @@ The following stations list is valid as of **2026-08-01**.
   * ACC Network
   * ESPNews
   * ESPN Deportes
-  * NFL Network (ESPN+)
+  * NFL Network (ESPN App Subscription Required, not TVE)
   * Disney Princesses
   * Pixar
   * Disney Throwbacks
@@ -168,7 +166,7 @@ Additional details are discussed elsewhere, but of note:
 
 * When NBC/Comcast spun off Versant for stations like MS NOW, CNBC, USA, SyFy, etcetera, they also moved into their own apps. Unfortunately, some of those apps appear to suffer from poor engineering and either cannot log in, cannot remember TVE credentials, crash on a regular basis, or some combination thereof and other issues, or they are missing entirely. Due to these situations, many stations are being excluded at this time.
 
-* ABC/Disney retired all their native TVE apps in 2024 (aside from ESPN and some custom streams on Disney+), as did CBS/Paramount/Skydance minus the core CBS app and the VH1/BET apps on Roku (although the latter may be eliminated in the near future). As such, it is not possible to get those providers' stations using this method unless you have a cable/OTT app with them. Without something like that, it's recommended to use **[PrismCast](https://github.com/hjdhjd/prismcast)** for these stations.
+* ABC/Disney retired all their native TVE apps in 2024 (aside from ESPN and some custom streams on Disney+), as did CBS/Paramount/Skydance minus the core CBS/CBS Sports/CBS News apps. As such, it is not possible to get those providers' stations using this method unless you have a cable/OTT app with them. Without something like that, it's recommended to use **[PrismCast](https://github.com/hjdhjd/prismcast)** for these stations.
 
 * Fox has additional exclusive stations for FoxOne subscribers. Much like with NBC, the existing configuration/plugin can be used in order to have those.
 
