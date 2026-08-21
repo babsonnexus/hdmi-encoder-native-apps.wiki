@@ -41,8 +41,6 @@ In order to implement this solution, there are many things you are going to need
     * CNBC
     * CBS
     * CBS Sports
-    * VH1 _[Roku Only]_
-    * BET _[Roku Only]_
     * ESPN
     * Disney+
     * FoxOne
